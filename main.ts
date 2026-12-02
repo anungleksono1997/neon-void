@@ -33,6 +33,14 @@ const caps: DossierCaps = {
 };
 
 mkdirSync(out, { recursive: true });
+
+// Fail fast when the playable game is missing: a hand-in without
+// game/index.html would be refused by the gate, so say so here
+// instead of handing in an empty game/.
+if (!existsSync(join(here, 'game', 'index.html'))) {
+  throw new Error('main.ts: refusing to hand in: game/index.html is missing');
+}
+
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
 if (existsSync(join(here, 'screenshots'))) {
