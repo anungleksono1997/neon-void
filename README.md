@@ -1,8 +1,8 @@
 # NEON VOID — Arcade Space Shooter
 
 [![make.fun bounty](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/OWNER/REPO/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/OWNER/REPO/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/anungleksono1997/neon-void/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/anungleksono1997/neon-void/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
 An original arcade game built for the [make.fun "Make the best arcade game" bounty](https://make.fun/bounty/best-arcade-game-20261201-2000). A neon vertical space shooter that runs in a desktop browser from static files — no network requests, no build step.
 
