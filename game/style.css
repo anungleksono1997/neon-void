@@ -1,0 +1,41 @@
+/* NEON VOID — local styles only, no external fonts or assets. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #03030a;
+  font-family: "Courier New", Courier, monospace;
+  color: #cfefff;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#wrap {
+  text-align: center;
+  padding: 8px;
+}
+
+#game {
+  display: block;
+  margin: 0 auto;
+  background: #050510;
+  border: 2px solid #00f0ff;
+  border-radius: 10px;
+  box-shadow: 0 0 32px rgba(0, 240, 255, 0.35), 0 0 90px rgba(255, 47, 214, 0.18);
+  cursor: crosshair;
+  touch-action: none;
+  image-rendering: auto;
+}
+
+#hint {
+  margin-top: 10px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #6fa8c4;
+}
